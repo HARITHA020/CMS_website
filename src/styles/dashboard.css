@@ -1,0 +1,121 @@
+/* Layout */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #5a189a;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  background-color: transparent;
+  border: none;
+  color: white;
+  padding: 12px;
+  margin: 5px 0;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  background-color: #7b2cbf;
+}
+
+/* Right content */
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+/* Tabs */
+.tabs {
+  margin: 10px 0 20px 0;
+}
+
+.tabs button {
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: 1px solid #5a189a;
+  background-color: white;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background-color: #5a189a;
+  color: white;
+}
+
+/* Forms */
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+form button {
+  padding: 10px 15px;
+  background-color: #5a189a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #7b2cbf;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: white;
+}
+
+table th, table td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+table th {
+  background-color: #5a189a;
+  color: white;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  width: 90%;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.logout-btn:hover {
+  background-color: #c0392b;
+}

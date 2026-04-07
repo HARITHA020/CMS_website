@@ -1,0 +1,68 @@
+/* 🌈 Background */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #5a189a, #9d4edd);
+}
+
+/* 📦 Login box */
+.login-box {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 15px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* 🧾 Heading */
+.login-box h2 {
+  margin-bottom: 20px;
+  color: #5a189a;
+}
+
+/* 🧾 Inputs + Select */
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: white;
+  font-size: 15px;
+}
+
+/* ✨ Focus effect */
+.login-box input:focus,
+.login-box select:focus {
+  outline: none;
+  border: 1px solid #7b2cbf;
+  box-shadow: 0 0 6px rgba(123, 44, 191, 0.4);
+}
+
+/* 🚫 Remove autofill color */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px white inset !important;
+  -webkit-text-fill-color: black !important;
+}
+
+/* 🔘 Button */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #5a189a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background: #7b2cbf;
+}
